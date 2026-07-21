@@ -1,0 +1,6 @@
+{
+  "name": "Online Complaint Management System",
+  "description": "An interactive showcase and simulator for a Spring Boot Online Complaint Management System, including complete compile-ready Java source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
